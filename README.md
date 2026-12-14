@@ -38,7 +38,6 @@ Looking for internship opportunities in DevOps, Cloud Computing and Python Devel
 
 - LinkedIn: https://linkedin.com/in/shrived-shivarkar-a19273227
 - GitHub: https://github.com/shriii310
-!--
-**shriii310/shriii310** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
 
 
